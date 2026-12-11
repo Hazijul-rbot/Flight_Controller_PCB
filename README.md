@@ -206,5 +206,5 @@ Flight_Controller_PCB/
 
 ## 👤 Author
 
-**MD Hazijul Haque**  
+**Hazijul Haque**  
 GitHub: [@Hazijul-rbot](https://github.com/Hazijul-rbot)
